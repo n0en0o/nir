@@ -1,0 +1,10 @@
+{
+  "alpha": 0.05, "epsilon": 0.1, "looks": [12], "budget": 36,
+  "setup": 1, "costs": [1, 1],
+  "outcomes": [
+    {"d": [0, 0], "probability": 0.01},
+    {"d": [0, 1], "probability": 0.19},
+    {"d": [1, 0], "probability": 0.04},
+    {"d": [1, 1], "probability": 0.76}
+  ]
+}

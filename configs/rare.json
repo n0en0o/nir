@@ -1,0 +1,10 @@
+{
+  "seed": 20261129, "repetitions": 100, "alpha": 0.05, "epsilon": 0.015,
+  "looks": [128, 1024, 8192], "budget": 65000,
+  "tests": [
+    {"name":"affected", "group":"db", "cost":1, "base":0.01},
+    {"name":"control", "group":"db", "cost":1, "base":0.01}
+  ],
+  "environments": [{"name":"stable", "setup":3, "shock":0}],
+  "scenarios": [{"name":"rare-sensitive", "kind":"rare", "shift":0.06, "affected":[0]}]
+}

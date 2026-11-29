@@ -1,0 +1,13 @@
+{
+  "seed": 7, "repetitions": 3, "alpha": 0.05, "epsilon": 0.15,
+  "looks": [16, 64, 256], "budget": 3200,
+  "tests": [
+    {"name":"checkout", "group":"db", "cost":1, "base":0.05},
+    {"name":"health", "group":"db", "cost":1, "base":0.05}
+  ],
+  "environments": [{"name":"A","setup":2,"shock":0},{"name":"B","setup":4,"shock":0.2}],
+  "scenarios": [
+    {"name":"confounded","kind":"confounded"},
+    {"name":"strong","kind":"regression","shift":0.7,"affected":[0]}
+  ]
+}
