@@ -1,0 +1,10 @@
+scenario,method,repetitions,positive_cells,negative_cells,false_growth,false_exclusion,undecided_positive,undecided_negative,covered,intervals_issued,fpr,fnr,undecided_positive_rate,undecided_negative_rate,undecided_rate,mean_decided,coverage_issued,any_error_rate,any_error_wilson95_low,any_error_wilson95_high,mean_cost,p95_cost,mean_blocks,mean_singles,mean_setups
+rare-sensitive,proposed,100,100,100,0,0,0,100,200,200,0,0,0,1,0.5,1,1,0,0,0.036993498207,57344,57344,8192,0,8192
+rare-sensitive,fixed,100,100,100,0,0,100,100,200,200,0,0,1,1,1,0,1,0,0,0.036993498207,48090,48090,9618,0,9618
+rare-sensitive,adaptive,100,100,100,0,0,0,100,200,200,0,0,0,1,0.5,1,1,0,0,0.036993498207,47972,65000,9594.4,0,9594.4
+rare-sensitive,crossed,100,100,100,0,0,0,100,200,200,0,0,0,1,0.5,1,1,0,0,0.036993498207,57344,57344,8192,0,8192
+rare-sensitive,balanced_batch,100,100,100,0,0,0,100,200,200,0,0,0,1,0.5,1,1,0,0,0.036993498207,57344,57344,8192,0,8192
+rare-sensitive,unpaired,100,100,100,0,0,100,100,200,200,0,0,1,1,1,0,1,0,0,0.036993498207,16384,16384,0,4096,4096
+rare-sensitive,archive_stratified,100,100,100,0,0,100,100,200,200,0,0,1,1,1,0,1,0,0,0.036993498207,16128,16128,0,4032,4032
+rare-sensitive,rerun,100,100,100,0,11,89,98,0,0,0,0.11,0.89,0.98,0.935,0.13,NA,0.11,0.0625419635706,0.186312965031,0.14,1,0,0.14,0
+rare-sensitive,rerun_fresh,100,100,100,0,11,89,98,0,0,0,0.11,0.89,0.98,0.935,0.13,NA,0.11,0.0625419635706,0.186312965031,0.6,4,0,0.15,0.15

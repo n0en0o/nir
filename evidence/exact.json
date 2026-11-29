@@ -1,0 +1,12 @@
+{
+  "optimal": {
+    "expected_decisions": 0.5403600876626365,
+    "expected_cost": 27.57839474024177
+  },
+  "proposed": {
+    "expected_decisions": 0.06871947673600004,
+    "expected_cost": 36
+  },
+  "optimal_states": 155,
+  "proposed_states": 78
+}
