@@ -1,0 +1,31 @@
+name: Sensitivity experiments
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'cmd/sensitivity/**'
+      - '.github/workflows/sensitivity.yml'
+      - 'configs/study.json'
+
+jobs:
+  experiment:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+          cache: false
+      - name: Check packages
+        run: go test ./...
+      - name: Run both sensitivity studies
+        run: go run ./cmd/sensitivity -base configs/study.json -out results/sensitivity -reps 200
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sensitivity-results
+          path: results/sensitivity/
+          if-no-files-found: warn
+          retention-days: 30
